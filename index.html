@@ -4,234 +4,269 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>丹奎投資有限公司 | Intelliai Capital Co., Ltd.</title>
-<link rel="icon" type="image/png" href="dankui-logo.png">
+<meta name="description" content="丹奎投資有限公司（Intelliai Capital Co., Ltd.）：依循景氣循環，專注生物科技與 AI 晶片半導體的家族資本投資。">
+<link rel="icon" type="image/png" href="dankui-logo1.png">
 <meta property="og:title" content="丹奎投資有限公司 | Intelliai Capital Co., Ltd.">
-<meta property="og:image" content="dankui-logo.png">
+<meta property="og:image" content="dankui-logo2.png">
 <style>
-:root{--bg:#f3f7fb;--surface:rgba(255,255,255,.82);--line:rgba(20,60,110,.16);--text:#0f1b2d;--muted:#51657c;--bio:#07946a;--si:#1f5fd0;--gold:#8f7010;--nav:rgba(243,247,251,.88);--grid:rgba(20,60,110,.06);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#050a14;--surface:rgba(12,22,38,.74);--line:rgba(110,190,255,.17);--text:#e6edf6;--muted:#8da2b8;--bio:#2de2a6;--si:#58a3ff;--gold:#d4af37;--nav:rgba(5,10,20,.86);--grid:rgba(110,190,255,.05)}}
-:root[data-theme="dark"]{--bg:#050a14;--surface:rgba(12,22,38,.74);--line:rgba(110,190,255,.17);--text:#e6edf6;--muted:#8da2b8;--bio:#2de2a6;--si:#58a3ff;--gold:#d4af37;--nav:rgba(5,10,20,.86);--grid:rgba(110,190,255,.05)}
-html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+:root{color-scheme:dark;--gold:#e6c36a;--bio:#2de2a6;--si:#58a3ff;--tx:#e8eef7;--mu:#9fb0c6;--ln:rgba(230,195,106,.22);--pn:rgba(6,11,24,.62);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",Roboto,Arial,sans-serif;line-height:1.7;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:44px 44px}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--nav);z-index:60}
+html{scroll-padding-top:80px}
+body{margin:0;background:#04080f radial-gradient(circle at 50% 30%,#0a1630,#04080f 70%);color:var(--tx);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",Arial,sans-serif;line-height:1.8}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:rgba(4,8,15,.9);z-index:60}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
-nav{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);background:var(--nav);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+#gl{position:fixed;inset:0;width:100vw;height:100vh;z-index:0}
+.nogl #gl{display:none}
+.veil{position:fixed;inset:0;background:#030710;opacity:0;z-index:1;pointer-events:none}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);background:linear-gradient(rgba(4,8,15,.85),rgba(4,8,15,.35));backdrop-filter:blur(10px);border-bottom:1px solid var(--ln)}
+nav .in{max-width:1120px;margin:0 auto;padding:0 22px;height:64px;display:flex;align-items:center;justify-content:space-between}
 .brand{display:flex;align-items:center;gap:12px}
-.logo{width:42px;height:42px;border-radius:10px;border:1px solid var(--line);background:url(dan-kuei-logo2-1024.png) 55% 21%/170% no-repeat}
-.brand b{display:block;font-size:16px;letter-spacing:.12em;line-height:1.2}
-.brand small{display:block;font-size:10px;letter-spacing:.22em;color:var(--muted);text-transform:uppercase}
-.links{display:flex;align-items:center;gap:22px;font-size:14px;color:var(--muted)}
-.links a:hover{color:var(--bio)}
-.pill{border:1px solid var(--si);color:var(--si);background:none;padding:6px 14px;border-radius:999px;font:inherit;font-size:13px;cursor:pointer}
-.pill:hover{background:color-mix(in srgb,var(--si) 14%,transparent)}
-@media(max-width:700px){.links a{display:none}}
-header.hero{position:relative;overflow:hidden;padding:150px 0 90px;min-height:620px}
-#helix{position:absolute;right:0;top:0;width:48%;height:100%;opacity:.5}
-.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
-.hero-logo{margin:0;justify-self:center;max-width:440px;width:100%;border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px color-mix(in srgb,var(--si) 28%,transparent)}
-.hero-logo img{display:block;width:100%;height:auto}
-@media(max-width:860px){.hero-grid{grid-template-columns:1fr}.hero-logo{max-width:320px}}
-@media(max-width:860px){#helix{width:100%;opacity:.28}}
-.hero .wrap{position:relative;z-index:2}
-.tag{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.2em;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--bio)}
-.tag i{width:7px;height:7px;border-radius:50%;background:var(--bio);box-shadow:0 0 10px var(--bio)}
-h1{font-size:clamp(34px,6vw,62px);line-height:1.15;margin:22px 0 18px;max-width:640px;letter-spacing:.02em}
-.grad{background:linear-gradient(100deg,var(--bio),var(--si));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.lead{max-width:560px;color:var(--muted);font-size:17px}
-.lead b{font-weight:600}.bio{color:var(--bio)}.si{color:var(--si)}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-.btn{padding:12px 24px;border-radius:12px;font:inherit;font-weight:600;font-size:15px;cursor:pointer;border:1px solid var(--line)}
-.btn.p{background:linear-gradient(100deg,var(--bio),var(--si));color:#03121c;border:0}
-.btn.s{background:var(--surface);color:var(--text);backdrop-filter:blur(8px)}
-.btn:hover{filter:brightness(1.1)}
-section{padding:64px 0}
-.eyebrow{font-size:12px;letter-spacing:.24em;color:var(--si);text-transform:uppercase}
-h2{font-size:26px;margin:6px 0 6px}
-.sub{color:var(--muted);font-size:14px;margin:0 0 34px}
-.grid{display:grid;gap:20px;grid-template-columns:repeat(3,1fr)}
+.logo{width:42px;height:42px;border-radius:10px;border:1px solid var(--ln);background:url(dankui-logo1.png) 55% 21%/170% no-repeat}
+.brand b{display:block;font-size:16px;letter-spacing:.14em;line-height:1.2}
+.brand small{display:block;font-size:10px;letter-spacing:.22em;color:var(--mu);text-transform:uppercase}
+.links{display:flex;gap:22px;align-items:center;font-size:14px;color:var(--mu)}
+.links a:hover{color:var(--gold)}
+.pill{background:none;border:1px solid var(--gold);color:var(--gold);padding:6px 14px;border-radius:999px;font:inherit;font-size:13px;cursor:pointer}
+.pill:hover{background:rgba(230,195,106,.12)}
+@media(max-width:760px){.links a{display:none}}
+main{position:relative;z-index:3}
+.ch{min-height:100vh;display:flex;align-items:center;padding:100px 0 60px}
+.wrap{max-width:1120px;width:100%;margin:0 auto;padding:0 22px}
+.panel{max-width:520px;padding:30px;border-radius:22px;background:var(--pn);backdrop-filter:blur(14px);border:1px solid var(--ln)}
+.eyebrow{font-size:12px;letter-spacing:.26em;color:var(--si);text-transform:uppercase}
+h1{font-size:clamp(44px,8vw,92px);line-height:1.08;margin:14px 0 6px;letter-spacing:.08em;background:linear-gradient(100deg,#fff,var(--gold) 55%,#c9892b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.en{font-size:clamp(13px,1.8vw,18px);letter-spacing:.34em;text-transform:uppercase;color:var(--mu)}
+.tagline{margin:22px 0 10px;font-size:clamp(20px,3vw,30px);color:var(--tx)}
+.lead{max-width:520px;color:var(--mu);font-size:16px}
+h2{font-size:clamp(26px,4vw,38px);margin:8px 0 14px;line-height:1.3}
+p{margin:0 0 14px;color:var(--mu);font-size:15px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{padding:12px 24px;border-radius:12px;font:inherit;font-weight:600;font-size:15px;cursor:pointer;border:1px solid var(--ln);background:var(--pn);color:var(--tx);backdrop-filter:blur(8px)}
+.btn.p{background:linear-gradient(100deg,var(--gold),#c9892b);color:#1a1204;border:0}
+.btn:hover{filter:brightness(1.12)}
+.hint{margin-top:40px;font-size:12px;letter-spacing:.2em;color:var(--mu)}
+.glyph{font-family:"Noto Serif TC","Songti TC",serif;font-size:clamp(96px,16vw,180px);font-weight:800;line-height:1;margin:0 0 6px}
+.g1{background:linear-gradient(160deg,#fff2c4,#f0a52e 55%,#b4561a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.g2{background:linear-gradient(160deg,#fff,#a9c8ff 55%,#4b7bd6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cycle{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 16px}
+.cycle span{padding:6px 14px;border-radius:999px;border:1px solid var(--ln);font-size:13px;color:var(--gold);background:rgba(230,195,106,.07)}
+.mid{justify-content:center;text-align:center;min-height:140vh}
+.mid .t{max-width:560px;margin:0 auto}
+.sec{padding:90px 0;position:relative}
+.sub{color:var(--mu);font-size:14px;margin:0 0 30px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(2,1fr)}
 @media(max-width:860px){.grid{grid-template-columns:1fr}}
-.card{display:flex;flex-direction:column;justify-content:space-between;padding:24px;border-radius:18px;background:var(--surface);border:1px solid var(--line);backdrop-filter:blur(10px);transition:.25s}
-.card:hover{transform:translateY(-3px);border-color:var(--si);box-shadow:0 10px 34px color-mix(in srgb,var(--si) 18%,transparent)}
-.card .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
-.badge{font-size:11px;padding:2px 9px;border-radius:6px;border:1px solid var(--line);color:var(--muted)}
-.card svg{width:34px;height:34px}
-.card h3{margin:0 0 8px;font-size:18px}
-.card p{margin:0;font-size:13px;color:var(--muted)}
-.go{margin-top:22px;font-size:13px;color:var(--si);font-weight:600}
-.live{background:none;border:1px solid var(--line);color:var(--text);cursor:pointer;margin-top:22px;width:100%;padding:9px;border-radius:10px;font:inherit;font-size:13px;font-weight:600}
-.live:hover{border-color:var(--bio);color:var(--bio)}
-.pillar{padding:26px;border-radius:18px;background:var(--surface);border:1px solid var(--line);position:relative;overflow:hidden}
-.pillar::before{content:"";position:absolute;left:0;top:0;right:0;height:3px;background:var(--c)}
-.pillar small{font-size:11px;letter-spacing:.2em;color:var(--c);text-transform:uppercase}
-.pillar h4{margin:8px 0;font-size:20px}
-.pillar p{margin:0;font-size:13px;color:var(--muted)}
-.pillar svg{width:44px;height:44px;margin-bottom:10px;color:var(--c)}
-.cross{margin-top:34px;padding:28px;border-radius:18px;border:1px dashed var(--line);background:var(--surface)}
-.cross h4{margin:0 0 14px;font-size:16px}
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.chips span{font-size:13px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:linear-gradient(100deg,color-mix(in srgb,var(--bio) 10%,transparent),color-mix(in srgb,var(--si) 10%,transparent))}
-footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;font-size:12px;color:var(--muted)}
-#modal{position:fixed;inset:0;background:rgba(0,0,0,.7);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:18px;z-index:70}
-#modal.open{display:flex}
-.dlg{position:relative;max-width:520px;width:100%;background:var(--bg);border:1px solid var(--si);border-radius:18px;padding:26px;box-shadow:0 20px 60px rgba(0,0,0,.4)}
-.dlg h3{margin:0 0 14px;font-size:18px;color:var(--bio)}
-.x{position:absolute;top:14px;right:16px;background:none;border:0;color:var(--muted);font-size:20px;cursor:pointer}
-.feed{max-height:260px;overflow-y:auto;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;margin-bottom:16px}
-.feed small{color:var(--muted);font-size:12px}
-.feed p{margin:2px 0 14px;font-size:13px;color:var(--muted)}
-.feed p.t{color:var(--text);font-weight:600;font-size:14px;margin-bottom:2px}
+.card{display:flex;flex-direction:column;justify-content:space-between;padding:26px;border-radius:20px;background:var(--pn);border:1px solid var(--ln);backdrop-filter:blur(14px);transition:.25s}
+.card:hover{transform:translateY(-3px);border-color:var(--gold);box-shadow:0 12px 40px rgba(230,195,106,.14)}
+.card h3{margin:0 0 8px;font-size:20px}
+.badge{font-size:11px;padding:2px 9px;border-radius:6px;border:1px solid var(--ln);color:var(--mu);display:inline-block;margin-bottom:12px}
+.go{margin-top:18px;font-size:13px;color:var(--gold);font-weight:600}
+.dots{display:flex;gap:8px;margin:6px 0 4px}
+.dots i{width:22px;height:22px;border-radius:50%;box-shadow:0 0 12px currentColor;background:currentColor}
+.gauge{height:10px;border-radius:99px;margin:10px 0 4px;background:linear-gradient(90deg,#d8473d,#e8934a,#e6d36a,#8fcf6a,#2de2a6)}
+.gl{display:flex;justify-content:space-between;font-size:11px;color:var(--mu)}
+.list{border-radius:20px;overflow:hidden;background:var(--pn);border:1px solid var(--ln);backdrop-filter:blur(14px)}
+.row{display:grid;grid-template-columns:100px 96px 1fr 24px;gap:12px;align-items:center;padding:16px 22px;border-bottom:1px solid var(--ln);font-size:14px}
+.row:last-child{border:0}
+.row:hover{background:rgba(230,195,106,.07)}
+.row time{color:var(--mu);font-size:13px}.row .tg{font-size:12px;color:var(--si)}.row b{font-weight:600}.row i{color:var(--gold);font-style:normal}
+@media(max-width:700px){.row{grid-template-columns:1fr 24px;gap:2px 8px}.row time,.row .tg{grid-column:1}.row b{grid-column:1}.row i{grid-column:2;grid-row:1/4}}
+footer{position:relative;z-index:3;border-top:1px solid var(--ln);padding:34px 0;text-align:center;font-size:12px;color:var(--mu);background:#030710}
+#doc{position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.72);backdrop-filter:blur(8px)}
+#doc.open{display:flex}
+.dlg{width:min(860px,100%);height:min(82vh,760px);display:flex;flex-direction:column;border-radius:18px;overflow:hidden;background:#070d1a;border:1px solid var(--gold);box-shadow:0 24px 70px rgba(0,0,0,.5)}
+.dh{display:flex;align-items:center;gap:12px;padding:12px 18px;border-bottom:1px solid var(--ln)}
+.dh b{flex:1;font-size:15px;color:var(--gold)}
+.dh a{font-size:12px;color:var(--si)}
+.dh button{background:none;border:0;color:var(--mu);font-size:20px;cursor:pointer}
+.dlg iframe{flex:1;width:100%;border:0;background:#070d1a}
 </style>
 </head>
 <body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="veil" id="veil"></div>
 
-<nav><div class="wrap">
-  <div class="brand"><div class="logo" role="img" aria-label="丹奎投資標誌"></div><div><b>丹奎投資</b><small>Intelliai Capital</small></div></div>
-  <div class="links">
-    <a href="#market">市場指標</a><a href="#pillars">核心理念</a>
-    <button class="pill" onclick="toggleModal()">官方公告</button>
-  </div>
+<nav><div class="in">
+  <a class="brand" href="#top"><div class="logo" role="img" aria-label="丹奎投資標誌"></div><div><b>丹奎投資</b><small>Intelliai Capital</small></div></a>
+  <div class="links"><a href="#story">品牌故事</a><a href="#market">景氣儀表</a><a href="#news">公告事項</a><a href="#research">研究報告</a><button class="pill" data-latest>最新公告</button></div>
 </div></nav>
 
-<header class="hero">
-  <canvas id="helix" aria-hidden="true"></canvas>
-  <div class="wrap hero-grid">
-    <div>
-    <span class="tag"><i></i>BIOTECH × AI SILICON · STRATEGIC CAPITAL</span>
-    <h1>從分子到晶片，<br><span class="grad">投資生命與智慧的未來</span></h1>
-    <p class="lead">丹奎投資（Intelliai Capital）以家族資本的穩健為基底，聚焦<b class="bio">生物科技</b>與<b class="si">AI 晶片半導體</b>兩大引擎，讓 DNA 的精準與矽晶的算力相互加乘。</p>
-    <div class="cta">
-      <a class="btn p" href="#market">即時市場觀測站</a>
-      <button class="btn s" onclick="toggleModal()">檢視最新公告</button>
-    </div>
-    </div>
-    <figure class="hero-logo"><img src="dan-kuei-logo2-1024.png" alt="丹奎投資 Intelliai Capital 標誌：結合 DNA、電路腦與晶片的實驗燒瓶" width="1024" height="1024"></figure>
-  </div>
-</header>
+<main>
+<section class="ch" id="top"><div class="wrap">
+  <div class="eyebrow">Biotech × AI Silicon · Family Capital</div>
+  <h1>丹奎投資</h1>
+  <div class="en">Intelliai Capital Co., Ltd.</div>
+  <div class="tagline">煉丹之精 ‧ 聚奎之智</div>
+  <p class="lead">intelliAI：現代、智慧與前瞻的投資理念。以家族資本的穩健為基底，聚焦生物科技與 AI 晶片半導體。</p>
+  <div class="cta"><a class="btn p" href="#story">進入品牌故事</a><a class="btn" href="#market">景氣儀表</a></div>
+  <div class="hint">滑動游標，晶圓會泛起漣漪　↓ 向下捲動，走進煉丹爐</div>
+</div></section>
 
-<section id="market"><div class="wrap">
-  <div class="eyebrow">Market Radar</div>
-  <h2>即時市場動態與公告</h2>
-  <p class="sub">整合總體經濟指標、全球市場情緒與丹奎投資官方聲明</p>
+<section class="ch" id="story"><div class="wrap"><div class="panel">
+  <div class="eyebrow">Brand Story</div>
+  <h2>依循景氣循環，穩健前行</h2>
+  <p>intelliAI，是 Intelligence 與 AI 的交會，代表現代、智慧與前瞻的投資理念。我們相信資本如同季節，有起落，也有節奏。</p>
+  <div class="cycle"><span>復甦</span><span>擴張</span><span>趨緩</span><span>收縮</span></div>
+  <p>我們以台灣景氣燈號與全球市場情緒觀察週期位置，順勢布局、逆勢守成。家族資本投資的核心只有三個字：穩健、傳承、信任。</p>
+</div></div></section>
+
+<section class="ch" id="dan"><div class="wrap"><div class="panel">
+  <div class="glyph g1">丹</div>
+  <div class="eyebrow">Biotech Advancement</div>
+  <h2>象徵生物科技的進步</h2>
+  <p>如同煉丹般的珍貴與努力，一次次精準的淬鍊，只為對全人類的健康作出貢獻。新藥研發、基因與細胞療法、精準醫療，是「丹」的方向。</p>
+</div></div></section>
+
+<section class="ch" id="kui"><div class="wrap"><div class="panel">
+  <div class="glyph g2">奎</div>
+  <div class="eyebrow">Silicon &amp; AI Evolution</div>
+  <h2>土中之矽，化為晶圓</h2>
+  <p>土中的矽轉化為晶圓 IC，再轉化成科技，進而促進人工智慧的發展。半導體供應鏈與 AI 算力，是「奎」的方向。</p>
+</div></div></section>
+
+<section class="ch mid" id="furnace"><div class="t">
+  <div class="eyebrow">Inside the Furnace</div>
+  <h2>爐內，一片尚未切割的矽晶圓</h2>
+  <p>完整、純淨、蘊含無限可能。我們看見的不只是晶片，而是尚待成形的未來。</p>
+</div></section>
+
+<section class="sec" id="market"><div class="wrap">
+  <div class="eyebrow">Cycle Radar</div>
+  <h2>景氣循環儀表</h2>
+  <p class="sub">兩把尺，量測景氣與情緒的位置</p>
   <div class="grid">
     <a class="card" href="https://index.ndc.gov.tw/n/zh_tw" target="_blank" rel="noopener noreferrer">
-      <div>
-        <div class="top">
-          <svg viewBox="0 0 24 24" fill="none" stroke="var(--bio)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
-          <span class="badge">國家發展委員會</span>
-        </div>
-        <h3>台灣景氣對策燈號</h3>
-        <p>如同景氣的「心電圖」，追蹤台灣總體經濟擴張與收縮訊號，作為資產配置與景氣循環的判斷基準。</p>
-      </div>
+      <div><span class="badge">國家發展委員會</span><h3>台灣景氣對策燈號</h3>
+      <div class="dots"><i style="color:#d8473d"></i><i style="color:#e8934a"></i><i style="color:#4cc77a"></i><i style="color:#6aa8e8"></i><i style="color:#3b5fd0"></i></div>
+      <p>從紅燈（熱絡）到藍燈（低迷），追蹤台灣景氣擴張與收縮的訊號，作為週期判斷的基準。</p></div>
       <div class="go">前往國發會觀測頁面 →</div>
     </a>
     <a class="card" href="https://edition.cnn.com/markets/fear-and-greed?utm_source=hp" target="_blank" rel="noopener noreferrer">
-      <div>
-        <div class="top">
-          <svg viewBox="0 0 24 24" fill="none" stroke="var(--si)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-6"/><circle cx="12" cy="18" r="1.2"/></svg>
-          <span class="badge">CNN Markets</span>
-        </div>
-        <h3>CNN 恐懼與貪婪指標</h3>
-        <p>如同市場情緒的「感測器」，監測美股與全球資本市場的動能、避險需求與極端情緒，輔助風險控管。</p>
-      </div>
-      <div class="go">前往 CNN 市場恐懼指數 →</div>
+      <div><span class="badge">CNN Markets</span><h3>CNN 恐懼與貪婪指標</h3>
+      <div class="gauge"></div><div class="gl"><span>極度恐懼</span><span>極度貪婪</span></div>
+      <p style="margin-top:12px">監測美股與全球市場的動能、避險需求與極端情緒，輔助風險控管。</p></div>
+      <div class="go">前往 CNN 恐懼貪婪指標 →</div>
     </a>
-    <div class="card">
-      <div>
-        <div class="top">
-          <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg>
-          <span class="badge">官方公告</span>
-        </div>
-        <h3>丹奎投資 官方公告</h3>
-        <p>2026 年第 3 季投資組合動態調整已發布，請開啟公告視窗檢視詳細內容。</p>
-      </div>
-      <button class="live" onclick="toggleModal()">開啟文字公告視窗</button>
-    </div>
   </div>
 </div></section>
 
-<section id="pillars"><div class="wrap">
-  <div class="eyebrow">Our Dual Engine</div>
-  <h2>雙引擎 · 一份傳承</h2>
-  <p class="sub">丹，煉就生命之精；奎，聚成智慧之芯。</p>
-  <div class="grid">
-    <div class="pillar" style="--c:var(--bio)">
-      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 6c0 12 20 12 20 24s-20 12-20 12M34 6c0 12-20 12-20 24s20 12 20 12"/><path d="M17 12h14M17 36h14M19 24h10"/></svg>
-      <small>Biotech Advancement</small>
-      <h4>「丹」── 生醫與健康</h4>
-      <p>如煉丹般精準而執著。聚焦新藥研發、基因與細胞療法、精準醫療與預防醫學，為生命品質創造長期價值。</p>
-    </div>
-    <div class="pillar" style="--c:var(--si)">
-      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="12" width="24" height="24" rx="3"/><rect x="19" y="19" width="10" height="10"/><path d="M18 6v6M24 6v6M30 6v6M18 36v6M24 36v6M30 36v6M6 18h6M6 24h6M6 30h6M36 18h6M36 24h6M36 30h6"/></svg>
-      <small>Silicon &amp; AI Evolution</small>
-      <h4>「奎」── 晶圓與 AI</h4>
-      <p>將砂石淬鍊為矽晶 IC。佈局半導體供應鏈、AI 加速晶片與演算法，為下一世代的算力奠基。</p>
-    </div>
-    <div class="pillar" style="--c:var(--gold)">
-      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6l15 6v11c0 9-6 15-15 19C15 38 9 32 9 23V12z"/><path d="M17 24l5 5 9-10"/></svg>
-      <small>Family Legacy</small>
-      <h4>家族資本 ── 穩健傳承</h4>
-      <p>以跨世代的嚴謹風控與誠信為基石，結合 Intelliai 的數據思維，實現資本的長期增值與信任傳承。</p>
-    </div>
-  </div>
-  <div class="cross">
-    <h4>兩大引擎的交會點</h4>
-    <div class="chips"><span>AI 輔助藥物探索</span><span>基因定序與生醫運算</span><span>精準醫療晶片</span><span>醫材感測 IC</span><span>臨床數據與演算法</span></div>
+<section class="sec" id="news"><div class="wrap">
+  <div class="eyebrow">Announcements</div>
+  <h2>公告事項</h2>
+  <p class="sub">點選後以公告視窗開啟，亦可於新分頁開啟獨立頁面</p>
+  <div class="list">
+    <a class="row" href="notice-2026-09-20.html" data-doc="策略公告"><time>2026-09-20</time><span class="tg">策略公告</span><b>家族資產配置與總體市場展望</b><i>→</i></a>
+    <a class="row" href="notice-2026-08-15.html" data-doc="合規聲明"><time>2026-08-15</time><span class="tg">合規聲明</span><b>免責與合規提醒</b><i>→</i></a>
   </div>
 </div></section>
+
+<section class="sec" id="research"><div class="wrap">
+  <div class="eyebrow">Research</div>
+  <h2>研究報告</h2>
+  <p class="sub">景氣循環、AI 半導體與生醫產業的觀察紀錄</p>
+  <div class="list">
+    <a class="row" href="research-2026-q3.html" data-doc="研究報告"><time>2026 Q3</time><span class="tg">總體</span><b>資本配置與景氣循環觀察</b><i>→</i></a>
+    <a class="row" href="research-ai-semiconductor.html" data-doc="研究報告"><time>2026</time><span class="tg">奎 ‧ 半導體</span><b>AI 算力與半導體封裝產業觀察</b><i>→</i></a>
+    <a class="row" href="research-biotech.html" data-doc="研究報告"><time>2026</time><span class="tg">丹 ‧ 生醫</span><b>生醫基因療法產業追蹤</b><i>→</i></a>
+  </div>
+</div></section>
+</main>
 
 <footer><div class="wrap">
-  <div class="logo" role="img" aria-label="丹奎投資標誌" style="margin:0 auto 12px"></div>
+  <img src="dankui-logo2.png" alt="丹奎投資 Intelliai Capital 標誌" width="96" height="96" style="width:96px;height:96px;border-radius:14px;margin:0 auto 12px;display:block">
   <p>© 2026 丹奎投資有限公司 Intelliai Capital Co., Ltd. All Rights Reserved.</p>
-  <p>本網站資訊僅供家族辦公室內部交流與品牌形象展示。</p>
+  <p style="margin:0">本網站資訊僅供內部研究與品牌形象展示，不構成任何投資邀約或個股推薦。</p>
 </div></footer>
 
-<div id="modal" onclick="if(event.target===this)toggleModal()">
-  <div class="dlg" role="dialog" aria-modal="true" aria-label="官方公告">
-    <button class="x" onclick="toggleModal()" aria-label="關閉">✕</button>
-    <h3>丹奎投資有限公司 官方公告</h3>
-    <div class="feed">
-      <small>2026-09-20 | 策略公告</small>
-      <p class="t">【家族資產配置與總體市場展望】</p>
-      <p>因應全球 AI 算力基礎設施擴建與生醫基因療法的突破，丹奎投資（Intelliai Capital）已完成 2026 年第三季的投資組合動態調整，重點加碼半導體晶圓封裝與臨床新創資產。</p>
-      <small>2026-08-15 | 合規聲明</small>
-      <p class="t">【免責與合規提醒】</p>
-      <p>本公司網站所載之台灣景氣燈號與 CNN 恐懼貪婪指標連結僅供內部研究與訪客參考，不構成任何形式之投資邀約或個股推薦。</p>
-    </div>
-    <div style="text-align:right"><button class="btn p" onclick="toggleModal()" style="padding:8px 20px;font-size:13px">確認並關閉</button></div>
+<div id="doc" onclick="if(event.target===this)closeDoc()">
+  <div class="dlg" role="dialog" aria-modal="true" aria-label="公告視窗">
+    <div class="dh"><b id="dt"></b><a id="dl" target="_blank" rel="noopener">新分頁開啟 ↗</a><button onclick="closeDoc()" aria-label="關閉">✕</button></div>
+    <iframe id="df" title="公告內容"></iframe>
   </div>
 </div>
 
 <script>
-function toggleModal(){document.getElementById('modal').classList.toggle('open')}
-document.addEventListener('keydown',function(e){if(e.key==='Escape')document.getElementById('modal').classList.remove('open')});
+function openDoc(u,t){document.getElementById('df').src=u;document.getElementById('dt').textContent=t;document.getElementById('dl').href=u;document.getElementById('doc').classList.add('open')}
+function closeDoc(){document.getElementById('doc').classList.remove('open');document.getElementById('df').src='about:blank'}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeDoc()});
+document.querySelectorAll('a[data-doc]').forEach(function(a){a.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();openDoc(a.getAttribute('href'),a.querySelector('b').textContent)})});
+document.querySelector('[data-latest]').addEventListener('click',function(){openDoc('notice-2026-09-20.html','家族資產配置與總體市場展望')});
+
 (function(){
-  var c=document.getElementById('helix'),g=c.getContext('2d'),W,H,t=0;
-  var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function size(){var r=c.getBoundingClientRect(),d=window.devicePixelRatio||1;W=r.width;H=r.height;c.width=W*d;c.height=H*d;g.setTransform(d,0,0,d,0,0)}
-  function draw(){
-    var cs=getComputedStyle(document.documentElement),bio=cs.getPropertyValue('--bio').trim(),si=cs.getPropertyValue('--si').trim();
-    g.clearRect(0,0,W,H);
-    var cx=W*.55,A=Math.min(W*.22,120),n=Math.floor(H/16),i,p,x1,x2,y,z;
-    for(i=0;i<n;i++){
-      y=i*16+8;p=t+i*.32;x1=cx+Math.sin(p)*A;x2=cx-Math.sin(p)*A;z=Math.cos(p);
-      if(i%2===0){
-        g.globalAlpha=.35;g.strokeStyle=si;g.lineWidth=1.2;g.beginPath();g.moveTo(x1,y);g.lineTo(x2,y);g.stroke();
-        g.fillStyle=bio;g.fillRect((x1+x2)/2-2,y-2,4,4);
-      }
-      g.globalAlpha=.55+.45*z;g.fillStyle=bio;g.beginPath();g.arc(x1,y,3+z*1.6,0,7);g.fill();
-      g.globalAlpha=.55-.45*z;g.fillStyle=si;g.beginPath();g.arc(x2,y,3-z*1.6,0,7);g.fill();
-    }
-    g.globalAlpha=.25;g.strokeStyle=si;g.lineWidth=1;
-    for(i=0;i<6;i++){y=H*(.12+i*.15);g.beginPath();g.moveTo(W,y);g.lineTo(W-40-i*14,y);g.lineTo(W-60-i*14,y+14);g.stroke();g.fillStyle=si;g.fillRect(W-62-i*14,y+12,4,4)}
-    g.globalAlpha=1;
-  }
-  function loop(){t+=.018;draw();requestAnimationFrame(loop)}
-  size();window.addEventListener('resize',function(){size();draw()});
-  if(still)draw();else loop();
+var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function ss(a,b,x){x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)}
+var veil=document.getElementById('veil');
+var cur=0,tgt=0,W=innerWidth,H=innerHeight;
+function readScroll(){tgt=scrollY/innerHeight}
+addEventListener('scroll',readScroll,{passive:true});readScroll();cur=tgt;
+function ui(s){veil.style.opacity=ss(4.6,5.6,s)*.6}
+var c=document.getElementById('gl'),gl=c.getContext('webgl',{antialias:false,alpha:false})||c.getContext('experimental-webgl');
+if(!gl){document.body.classList.add('nogl');(function f(){cur+=(tgt-cur)*.1;ui(cur);requestAnimationFrame(f)})();return}
+var FS='precision highp float;uniform vec2 uRes,uC;uniform float uT,uZ,uF,uIn;uniform vec3 uRip[6];'+
+'float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}'+
+'float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1.,0.)),f.x),mix(h(i+vec2(0.,1.)),h(i+vec2(1.,1.)),f.x),f.y);}'+
+'float fbm(vec2 p){float a=.5,s=0.;for(int i=0;i<4;i++){s+=a*n(p);p=p*2.03+7.1;a*=.5;}return s;}'+
+'void main(){'+
+'vec2 uv=(gl_FragCoord.xy*2.-uRes)/uRes.y;'+
+'vec2 m=vec2(0.);float hl=0.;'+
+'for(int i=0;i<6;i++){vec2 d=uv-uRip[i].xy;float r=length(d);float a=uT-uRip[i].z;if(a>0.&&a<4.){float w=sin(r*26.-a*7.)*exp(-a*1.4)*exp(-r*2.2);m+=d/(r+1e-3)*w*.035;hl+=w;}}'+
+'vec2 q=uv+m;'+
+'float R=.62;vec2 p=(q-uC)/uZ;float r=length(p);float d=r-R;'+
+'float disc=smoothstep(.004,-.004,d)*smoothstep(-.9*R-.006,-.9*R+.006,p.y);'+
+'vec2 cell=p/R*13.;vec2 id=floor(cell);vec2 fr=abs(fract(cell)-.5);float dv=h(id);'+
+'float edge=smoothstep(.465,.5,max(fr.x,fr.y));'+
+'vec3 irid=.5+.5*cos(6.2831*(vec3(0.,.33,.67)+r*1.2+atan(p.y,p.x)*.1+uT*.02+dv*.12));'+
+'vec3 w=vec3(.07,.11,.2)+irid*(.22+.12*dv);'+
+'w+=pow(max(0.,1.-abs(p.x*.8+p.y*.6+sin(uT*.15)*.35)*2.6),3.)*.28;'+
+'w=mix(w,vec3(.8,.9,1.),edge*.35);w*=1.-.35*smoothstep(.3,1.,r/R);'+
+'vec3 bg=mix(vec3(.02,.04,.09),vec3(.04,.08,.17),smoothstep(-1.,1.,uv.y));'+
+'vec2 sc=floor(uv*80.);float sh=h(sc);bg+=step(.9965,sh)*(.5+.5*sin(uT*2.+sh*30.))*vec3(.7,.8,1.)*(.25+uIn*.75);'+
+'bg+=vec3(.9,.65,.2)*.14*uIn*fbm(uv*2.-vec2(0.,uT*.1))*smoothstep(.3,-1.,uv.y);'+
+'float low=smoothstep(.9,-.7,p.y/R);'+
+'vec2 fp=vec2(p.x*2.8,p.y*2.2-uT*1.25);float heat=fbm(fp)+.5*fbm(fp*2.1+3.);'+
+'float fall=smoothstep(.85,-.05,d);'+
+'float fi=clamp((heat-.55)*2.4*fall*(.2+.95*low),0.,1.)*uF;'+
+'vec3 fc=mix(vec3(.9,.25,.02),vec3(1.,.72,.2),fi);fc=mix(fc,vec3(1.,.95,.8),smoothstep(.7,1.,fi));'+
+'vec3 col=mix(bg,w,disc);'+
+'col+=fc*fi*mix(1.,.5,disc);'+
+'col+=vec3(.9,.6,.15)*.12*uF*smoothstep(.9,0.,d)*low;'+
+'col+=vec3(.85,.65,.2)*smoothstep(.012,0.,abs(d))*.55*(1.-uIn*.5);'+
+'col+=vec3(.35,.6,1.)*abs(hl)*.06;'+
+'col*=1.-.25*dot(uv*.5,uv*.5);'+
+'gl_FragColor=vec4(col,1.);}';
+function sh(t,s){var o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS)){console.error(gl.getShaderInfoLog(o));return null}return o}
+var vs=sh(gl.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'),fs=sh(gl.FRAGMENT_SHADER,FS);
+if(!vs||!fs){document.body.classList.add('nogl');(function f(){cur+=(tgt-cur)*.1;ui(cur);requestAnimationFrame(f)})();return}
+var pg=gl.createProgram();gl.attachShader(pg,vs);gl.attachShader(pg,fs);gl.linkProgram(pg);gl.useProgram(pg);
+var bf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+var al=gl.getAttribLocation(pg,'a');gl.enableVertexAttribArray(al);gl.vertexAttribPointer(al,2,gl.FLOAT,false,0,0);
+var U={};['uRes','uC','uT','uZ','uF','uIn','uRip'].forEach(function(k){U[k]=gl.getUniformLocation(pg,k)});
+var rip=new Float32Array(18),ri=0,lastR=0;for(var i=0;i<6;i++)rip[i*3+2]=-100;
+function size(){W=innerWidth;H=innerHeight;var d=Math.min(devicePixelRatio||1,1.5)*.8;c.width=Math.round(W*d);c.height=Math.round(H*d);gl.viewport(0,0,c.width,c.height)}
+size();addEventListener('resize',size);
+var T0=performance.now();
+function addRip(x,y){if(calm)return;var now=(performance.now()-T0)/1000;if(now-lastR<.07)return;lastR=now;
+  rip[ri*3]=(2*x*c.width/W-c.width)/c.height;rip[ri*3+1]=(c.height-2*y*c.height/H)/c.height;rip[ri*3+2]=now;ri=(ri+1)%6}
+addEventListener('pointermove',function(e){addRip(e.clientX,e.clientY)});
+addEventListener('pointerdown',function(e){lastR=0;addRip(e.clientX,e.clientY)});
+function frame(){
+  cur+=(tgt-cur)*.08;var s=cur,asp=W/H,big=asp>1;
+  var e=ss(.2,1.4,s),z=ss(3,4.6,s);
+  var base=big?1:Math.max(.55,asp*1.2);
+  gl.uniform2f(U.uRes,c.width,c.height);
+  gl.uniform2f(U.uC,(big?asp*.42:0)*(1-e),(big?0:.42)*(1-e));
+  gl.uniform1f(U.uT,calm?2:(performance.now()-T0)/1000);
+  gl.uniform1f(U.uZ,base*Math.pow(10,z));
+  gl.uniform1f(U.uF,1-.7*ss(.6,2.4,s));
+  gl.uniform1f(U.uIn,ss(2.6,4.4,s));
+  gl.uniform3fv(U.uRip,rip);
+  gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+  ui(s);requestAnimationFrame(frame);
+}
+frame();
 })();
 </script>
 </body>
 </html>
+
+
